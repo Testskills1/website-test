@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beyond-G Global Innovation Center</title>
+
+  <style>
+    :root {
+      --dark-blue: #003f7f;
+      --light-blue: #36a9d6;
+      --text-black: #000000;
+      --bg-white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg-white);
+      color: var(--text-black);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .page {
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 35px 20px;
+    }
+
+    .welcome-box {
+      position: relative;
+      width: 760px;
+      max-width: 100%;
+      padding: 5px 45px 30px 55px;
+    }
+
+    .quote-open,
+    .quote-close {
+      position: absolute;
+      color: var(--light-blue);
+      font-size: 78px;
+      font-weight: bold;
+      line-height: 1;
+      text-shadow: 2px 2px 0 rgba(0, 63, 127, 0.25);
+    }
+
+    .quote-open {
+      top: -5px;
+      left: 5px;
+    }
+
+    .quote-close {
+      right: 25px;
+      bottom: 110px;
+    }
+
+    .title {
+      margin-bottom: 34px;
+    }
+
+    .title h1 {
+      margin: 0 0 4px 0;
+      font-size: 27px;
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    .title h2 {
+      margin: 0;
+      font-size: 25px;
+      line-height: 1.2;
+      font-weight: 700;
+      color: var(--dark-blue);
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .title h2 .blue-g {
+      color: var(--light-blue);
+    }
+
+    .content {
+      width: 660px;
+      max-width: 100%;
+      font-size: 17px;
+      line-height: 1.42;
+      text-align: justify;
+    }
+
+    .content p {
+      margin: 0 0 28px 0;
+    }
+
+    .highlight {
+      color: var(--light-blue);
+      font-weight: 700;
+    }
+
+    .signature-section {
+      margin-top: 48px;
+    }
+
+    .director {
+      margin: 0 0 12px 0;
+      font-size: 17px;
+      line-height: 1.3;
+    }
+
+    .signature {
+      font-family: "Segoe Script", "Lucida Handwriting", "Brush Script MT", cursive;
+      font-size: 32px;
+      line-height: 1;
+      color: #000000;
+      transform: rotate(-3deg);
+      display: inline-block;
+    }
+
+    @media (max-width: 700px) {
+      .page {
+        padding: 25px 14px;
+      }
+
+      .welcome-box {
+        padding: 35px 18px 30px 35px;
+      }
+
+      .quote-open,
+      .quote-close {
+        font-size: 60px;
+      }
+
+      .quote-open {
+        top: 0;
+        left: 0;
+      }
+
+      .quote-close {
+        right: 10px;
+        bottom: 115px;
+      }
+
+      .title h1 {
+        font-size: 23px;
+      }
+
+      .title h2 {
+        font-size: 21px;
+      }
+
+      .content {
+        font-size: 16px;
+        text-align: left;
+      }
+
+      .signature {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <section class="welcome-box">
+
+      <div class="quote-open">“</div>
+
+      <div class="title">
+        <h1>Thank you for visiting</h1>
+        <h2>BEYOND-<span class="blue-g">G</span> GLOBAL INNOVATION CENTER</h2>
+      </div>
+
+      <div class="content">
+        <p>
+          The Beyond-G Global Innovation Center was established in August 2024 with support
+          from the National Research Foundation of Korea. Our mission is to research and
+          develop <span class="highlight">next-generation communications technologies</span>
+          that enable <span class="highlight">hyper-connectivity</span>,
+          <span class="highlight">hyper-intelligence</span>, and
+          <span class="highlight">the realization of hyper-space</span>.
+        </p>
+
+        <p>
+          We are growing into a leading global research hub by combining excellence in research
+          with strong industry collaboration and human resource development.
+        </p>
+      </div>
+
+      <div class="quote-close">”</div>
+
+      <div class="signature-section">
+        <p class="director">Director, Beyond-G Global Innovation Center</p>
+        <div class="signature">Sunwoo Kim</div>
+      </div>
+
+    </section>
+  </main>
+</body>
+</html>
